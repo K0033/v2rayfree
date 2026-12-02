@@ -24,7 +24,7 @@
 
 ### 🔗 永久订阅地址
 
-https://vpn-2d6.pages.dev/sub?token=c4c289e144a4ce6c346a12531a41c931
+https://vpn.k03.us.ci/sub?token=e9da96c715758088258431917d6da72d
 
 ### 🔳 订阅二维码
 
